@@ -7,9 +7,9 @@
   "theme_color": "#f59e0b",
   "icons": [
     {
-      "src": "https://flaticon.com",
+      "src": "mess.jpeg",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/jpeg"
     }
   ]
 }
